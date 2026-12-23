@@ -4,6 +4,7 @@ Homebrew formula for [NowAIKit](https://nowaikit.com), the AI toolkit for Servic
 
 ```bash
 brew tap aartiq/tap
+brew trust aartiq/tap
 brew install nowaikit
 nowaikit setup
 ```
