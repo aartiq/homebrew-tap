@@ -1,25 +1,13 @@
 # homebrew-tap
 
-Homebrew formulae for [NowAIKit](https://github.com/aartiq/nowaikit) — The Most Comprehensive ServiceNow AI Toolkit.
-
-## Install
+Homebrew formula for [NowAIKit](https://nowaikit.com), the AI toolkit for ServiceNow: 500+ tools, 40 AI skills and a command line.
 
 ```bash
 brew tap aartiq/tap
 brew install nowaikit
+nowaikit setup
 ```
 
-## What is NowAIKit?
-
-NowAIKit is an MCP server with 400+ tools for ServiceNow development, administration, and AI-powered automation. Works with Claude, ChatGPT, Cursor, Windsurf, and any MCP-compatible client.
-
-- 400+ ServiceNow tools (ITSM, CMDB, Security, HR, CSM, and more)
-- 26 built-in AI capabilities (scan, review, build, ops, docs)
-- Direct execution mode (BYOK — Anthropic, OpenAI, Ollama)
-- Zero-dependency setup via npx
-
-## Links
-
+- [Docs](https://nowaikit.com/docs)
 - [npm](https://www.npmjs.com/package/nowaikit)
-- [GitHub](https://github.com/aartiq/nowaikit)
-- [Website](https://nowaikit.com)
+- [GitHub](https://github.com/aartiq/servicenow-mcp)
