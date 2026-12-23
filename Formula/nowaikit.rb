@@ -3,7 +3,7 @@ class Nowaikit < Formula
   homepage "https://nowaikit.com"
   url "https://registry.npmjs.org/nowaikit/-/nowaikit-5.5.0.tgz"
   sha256 "4fe15af83af3131c2c12d7cf4fc4bf64014bbcfc8ed23a69a30e08946f6a1836"
-  license :cannot_represent
+  license "Elastic-2.0"
 
   depends_on "node"
 
