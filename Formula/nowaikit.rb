@@ -1,8 +1,8 @@
 class Nowaikit < Formula
   desc "AI toolkit for ServiceNow: MCP server, AI skills and CLI"
   homepage "https://nowaikit.com"
-  url "https://registry.npmjs.org/nowaikit/-/nowaikit-5.5.0.tgz"
-  sha256 "4fe15af83af3131c2c12d7cf4fc4bf64014bbcfc8ed23a69a30e08946f6a1836"
+  url "https://registry.npmjs.org/nowaikit/-/nowaikit-5.5.1.tgz"
+  sha256 "0dfc9e721525d96acb0a7bf7a40a9f146692681e606334b637fa13e5d6127c86"
   license "Elastic-2.0"
 
   depends_on "node"
@@ -13,6 +13,6 @@ class Nowaikit < Formula
   end
 
   test do
-    assert_match "5.5.0", shell_output("#{bin}/nowaikit --version")
+    assert_match "5.5.1", shell_output("#{bin}/nowaikit --version")
   end
 end
